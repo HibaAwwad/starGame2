@@ -1,0 +1,38 @@
+Adding Number Hunter
+Hiba Awwad  
+1220722  
+ 
+1)The Chosen Learning Skill
+
+This game helps children practice (basic addition) in a fun way. Players collect numbers and add them together to reach target goals, improving their mental math skills while playing.
+
+------------------------------------------------------------------------------------
+
+2)How Gameplay Mechanics Support Learning
+
+Players start with number 1 and collect floating star numbers to increase their total. Each star shows a number that gets added to the player's current number. The game displays the current number and target clearly, so players always know how much more they need.
+
+The 45-second time limit encourages quick mental calculation without being stressful. Five levels with increasing difficulty help children gradually improve their skills:
+    Levels 1-2:Small numbers (1-10) and easier targets
+    Levels 3-4:Medium numbers (5-25) and higher targets  
+    Level 5:Larger numbers (10-40) and challenging targets
+
+This gradual increase ensures children learn at a comfortable pace without feeling overwhelmed.
+
+------------------------------------------------------------------------------------
+3)Win and Loss Conditions
+
+How to Win:
+- Complete all 5 levels by reaching the target number before time runs out
+- Each level gives 45 seconds to collect enough numbers to reach or exceed the target
+- Successfully reaching the target moves to the next level
+
+How to Lose:
+- If the timer reaches zero before reaching the target number, the game ends
+- The game shows progress: final number, the target needed, and level reached
+
+------------------------------------------------------------------------------------
+4)Motivation Elements Used
+
+The game uses several elements to keep children motivated and engaged. Stars have glowing and floating effects with particle explosions and sounds when collected. Positive messages like "Great job!" and "Awesome!" appear randomly to encourage players.
+The game tracks progress through a star counter and high score system that saves the best performance. All stats are clearly displayed on screen. There are no penalties for mistakes, and even when losing, the game shows achievements instead of failures. This positive approach motivates players to keep trying and improve their math skills.
